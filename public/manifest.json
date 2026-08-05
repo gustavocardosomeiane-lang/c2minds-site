@@ -1,0 +1,12 @@
+{
+  "name": "C2 Minds — Agência Criativa de Edição de Vídeo",
+  "short_name": "C2 Minds",
+  "description": "Cortes para redes sociais, edição de podcasts e vídeos para YouTube.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#09090B",
+  "theme_color": "#09090B",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}
