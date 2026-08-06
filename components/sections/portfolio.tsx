@@ -41,13 +41,28 @@ export function Portfolio() {
         </Reveal>
 
         <StaggerGroup className="mt-14 grid gap-6 sm:grid-cols-2">
-          {CASE_PLACEHOLDERS.map((item) => (
+          {CASE_PLACEHOLDERS.map((item, index) => (
             <motion.div key={item.category} variants={staggerItem}>
               <Card className="flex h-full flex-col overflow-hidden p-0">
                <div className="border-b border-line">
-  <video className="aspect-video w-full" controls>
-    <source src="/videos/video1.mp4" type="video/mp4" />
-  </video>
+  <video
+  className="aspect-video w-full"
+  controls
+  poster={`/videos/video${index + 1}-poster.jpg`}
+>
+  <source
+    src={
+      index === 0
+        ? "/videos/video1.mp4"
+        : index === 1
+        ? "/videos/video2.mp4"
+        : index === 2
+        ? "/videos/video3.mov"
+        : ""
+    }
+    type={index === 2 ? "video/quicktime" : "video/mp4"}
+  />
+</video>
 </div>
                 <div className="flex flex-1 flex-col p-6">
                   <span className="font-mono text-xs uppercase tracking-widest text-violet-light">
