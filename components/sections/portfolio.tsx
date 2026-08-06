@@ -16,9 +16,9 @@ import { TimelineDivider } from "@/components/timeline-divider";
  */
 const CASE_PLACEHOLDERS = [
   { category: "Coaches e infoprodutores", name: "Case em produção" },
-  { category: "E-commerce e lojas virtuais", name: "Case em produção" },
-  { category: "Criadores de conteúdo digital", name: "Case em produção" },
   { category: "Podcasts e canais no YouTube", name: "Case em produção" },
+  { category: "Criadores de conteúdo digital", name: "Case em produção" },
+  { category: "E-commerce e lojas virtuais", name: "Case em produção" },
 ];
 
 export function Portfolio() {
