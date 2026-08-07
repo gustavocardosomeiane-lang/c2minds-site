@@ -9,8 +9,8 @@ import { TimelineDivider } from "@/components/timeline-divider";
 const DIFFERENTIALS = [
   {
     icon: Zap,
-    title: "Entrega rápida e organizada",
-    text: "Fluxo de trabalho estruturado em pacotes, com prazos claros do briefing à entrega final.",
+    title: "Metodologia estruturada",
+    text: "Fluxo de trabalho organizado em etapas claras, do diagnóstico estratégico à entrega final.",
   },
   {
     icon: MessageCircle,
@@ -20,12 +20,12 @@ const DIFFERENTIALS = [
   {
     icon: TrendingUp,
     title: "Foco em conversão e retenção",
-    text: "Cada corte é pensado para prender atenção e gerar resultado real para a marca.",
+    text: "Cada peça de conteúdo é pensada para prender atenção e gerar resultado real para a marca.",
   },
   {
     icon: Palette,
-    title: "Estilo adaptado à marca",
-    text: "Identidade visual e ritmo de edição ajustados ao tom de cada cliente, sem fórmula única.",
+    title: "Posicionamento sob medida",
+    text: "Estratégia, identidade visual e ritmo de conteúdo ajustados ao tom de cada cliente, sem fórmula única.",
   },
 ];
 

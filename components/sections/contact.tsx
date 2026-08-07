@@ -72,7 +72,8 @@ export function Contact() {
               >
                 @c2minds
               </a>{" "}
-              e vamos transformar suas ideias em vídeos que geram resultados.
+              e vamos construir uma estratégia de conteúdo que gera resultado
+              real para a sua marca.
             </p>
 
             <div className="mt-10 flex items-center gap-4">
@@ -85,10 +86,6 @@ export function Contact() {
               >
                 <Instagram className="h-5 w-5" />
               </a>
-              {/* Placeholders editáveis: adicione o link real quando disponível */}
-              <span className="text-xs text-mist/60">
-                LinkedIn · GitHub · Behance · YouTube (em breve)
-              </span>
             </div>
           </Reveal>
         </div>

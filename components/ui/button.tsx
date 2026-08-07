@@ -14,9 +14,9 @@ export interface ButtonProps
 
 const variantStyles: Record<ButtonVariant, string> = {
   primary:
-    "bg-gradient-to-r from-violet to-violet-light text-bone shadow-[0_0_0_1px_rgba(168,85,247,0.25)] hover:shadow-glow hover:brightness-110",
+    "bg-gradient-to-r from-violet to-violet-light text-bone shadow-[0_0_0_1px_rgba(168,85,247,0.25)] hover:shadow-glow hover:brightness-110 active:scale-[0.98]",
   secondary:
-    "bg-transparent text-bone border border-line hover:border-violet hover:text-violet-light hover:shadow-glow-soft",
+    "bg-transparent text-bone border border-line hover:border-violet hover:text-violet-light hover:shadow-glow-soft active:scale-[0.98]",
   ghost: "bg-transparent text-mist hover:text-violet-light",
 };
 

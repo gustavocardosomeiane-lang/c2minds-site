@@ -23,8 +23,8 @@ export function Footer() {
             C2 Minds
           </a>
           <p className="mt-3 max-w-xs text-sm text-mist">
-            Agência criativa de edição de vídeo. Fundada em 2026 por Gustavo
-            Cardoso.
+            Estratégia de conteúdo e crescimento digital. Fundada em 2026 por
+            Gustavo Cardoso.
           </p>
         </div>
 

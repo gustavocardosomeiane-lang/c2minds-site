@@ -1,32 +1,35 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { Scissors, Mic, Youtube, ArrowUpRight } from "lucide-react";
+import { Compass, PenLine, Clapperboard, ArrowUpRight } from "lucide-react";
 import { Card } from "@/components/ui/card";
 import { StaggerGroup, staggerItem, Reveal } from "@/components/reveal";
 import { TimelineDivider } from "@/components/timeline-divider";
 
 const SERVICES = [
   {
-    icon: Scissors,
-    title: "Cortes para Redes Sociais",
+    icon: Compass,
+    title: "Estratégia & Posicionamento",
+    problem: "Conteúdo sem direção clara não constrói marca — só ocupa espaço no feed.",
     description:
-      "Vídeos verticais e rápidos para Instagram Reels, TikTok e Shorts, com legendas, motion e hooks que prendem a atenção.",
-    benefits: ["Legendas animadas", "Hooks nos primeiros segundos", "Formato ideal por plataforma"],
+      "Definimos posicionamento, pilares de conteúdo e linha editorial antes de qualquer produção, para que cada publicação empurre a marca na mesma direção.",
+    benefits: ["Diagnóstico de posicionamento", "Pilares e linha editorial", "Planejamento de calendário"],
   },
   {
-    icon: Mic,
-    title: "Edição de Podcasts",
+    icon: PenLine,
+    title: "Copywriting & Roteiro",
+    problem: "Um bom corte não salva um roteiro sem gancho — a atenção se perde nos 3 primeiros segundos.",
     description:
-      "Corte de longa duração, ajuste de áudio, inserção de capas, cortes virais para divulgação e versões para redes sociais.",
-    benefits: ["Ajuste e mixagem de áudio", "Cortes virais para divulgação", "Capas e identidade visual"],
+      "Escrevemos roteiros e legendas com gatilhos de retenção e conversão, transformando ideias soltas em narrativas que prendem do início ao fim.",
+    benefits: ["Ganchos de retenção", "Estrutura narrativa", "Copy para legendas e CTAs"],
   },
   {
-    icon: Youtube,
-    title: "Vídeos para YouTube",
+    icon: Clapperboard,
+    title: "Produção & Gestão de Conteúdo",
+    problem: "Estratégia sem execução consistente não gera crescimento.",
     description:
-      "Edição completa com intro, cards, zooms, memes, sons e dinâmica de retenção de audiência.",
-    benefits: ["Ritmo focado em retenção", "Zooms, memes e efeitos sonoros", "Cards e elementos de intro"],
+      "Cuidamos da edição, publicação e organização do conteúdo no dia a dia — cortes para redes sociais, podcasts e YouTube, com ritmo e identidade aplicados a cada entrega.",
+    benefits: ["Edição de alto padrão", "Gestão do calendário de publicação", "Adaptação por plataforma"],
   },
 ];
 
@@ -38,7 +41,7 @@ export function Services() {
 
         <Reveal>
           <h2 className="max-w-2xl text-balance font-display text-3xl font-semibold leading-tight sm:text-4xl">
-            Serviços pensados para cada formato
+            Da estratégia à entrega, sem ruído no meio
           </h2>
         </Reveal>
 
@@ -54,6 +57,9 @@ export function Services() {
                 </div>
 
                 <h3 className="mt-6 font-display text-xl font-medium">{service.title}</h3>
+                <p className="mt-3 text-sm italic leading-relaxed text-violet-light/80">
+                  {service.problem}
+                </p>
                 <p className="mt-3 flex-1 text-sm leading-relaxed text-mist">
                   {service.description}
                 </p>

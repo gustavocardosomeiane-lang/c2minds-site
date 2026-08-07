@@ -6,9 +6,14 @@ import { TimelineDivider } from "@/components/timeline-divider";
 
 const FAQS = [
   {
-    question: "Quais tipos de vídeo a C2 Minds edita?",
+    question: "O que a C2 Minds faz, exatamente?",
     answer:
-      "Cortes verticais para Instagram Reels, TikTok e Shorts, edição completa de podcasts (longa e cortes virais) e vídeos para YouTube com intro, cards e dinâmica de retenção.",
+      "Unimos estratégia, copywriting e produção: definimos posicionamento e linha editorial, escrevemos roteiros com foco em retenção e cuidamos da edição e publicação do conteúdo — tudo dentro de um mesmo processo.",
+  },
+  {
+    question: "A C2 Minds só faz edição de vídeo?",
+    answer:
+      "Não. A edição é a etapa final de um processo que começa em estratégia e copywriting. Trabalhamos cortes para redes sociais, podcasts e YouTube como execução de um planejamento de conteúdo.",
   },
   {
     question: "Para quem são os serviços da C2 Minds?",
@@ -16,12 +21,12 @@ const FAQS = [
       "Atendemos coaches e infoprodutores, e-commerce e lojas virtuais, criadores de conteúdo digital, além de podcasts e canais no YouTube.",
   },
   {
-    question: "Como funciona o processo de edição?",
+    question: "Como funciona o processo de trabalho?",
     answer:
-      "Passamos por briefing, planejamento, desenvolvimento, revisão, entrega e suporte — com comunicação direta em cada etapa para alinhar expectativas.",
+      "Passamos por briefing, estratégia, produção, revisão, entrega e suporte — com comunicação direta em cada etapa para alinhar expectativas.",
   },
   {
-    question: "Como envio minhas gravações para edição?",
+    question: "Como envio minhas gravações ou brief para o projeto?",
     answer:
       "Após o briefing inicial, combinamos o formato de envio de arquivos ideal para o volume e a duração do seu conteúdo.",
   },

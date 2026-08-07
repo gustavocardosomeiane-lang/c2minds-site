@@ -6,9 +6,9 @@ import { TimelineDivider } from "@/components/timeline-divider";
 import { toTimecode } from "@/lib/utils";
 
 const STEPS = [
-  { title: "Briefing", text: "Entendemos a marca, o público e o objetivo de cada peça antes de tocar em um único clipe." },
-  { title: "Planejamento", text: "Definimos ritmo, formato e estrutura de entrega alinhados à estratégia do cliente." },
-  { title: "Desenvolvimento", text: "Corte, legendagem, motion, color grading e mixagem de áudio ganham forma na timeline." },
+  { title: "Briefing", text: "Entendemos a marca, o público e o objetivo de cada peça antes de definir qualquer estratégia." },
+  { title: "Estratégia", text: "Definimos posicionamento, mensagem e formato de entrega alinhados ao crescimento do cliente." },
+  { title: "Produção", text: "Roteiro, corte, legendagem, motion e mixagem de áudio dão forma à estratégia definida." },
   { title: "Revisão", text: "Ajustes finos com comunicação direta para alinhar cada detalhe ao que foi combinado." },
   { title: "Entrega", text: "Exportação organizada nos formatos ideais para cada plataforma, dentro do prazo." },
   { title: "Suporte", text: "Acompanhamento pós-entrega para ajustes pontuais e novas demandas." },
@@ -22,7 +22,7 @@ export function Process() {
 
         <Reveal>
           <h2 className="max-w-xl text-balance font-display text-3xl font-semibold leading-tight sm:text-4xl">
-            Da gravação bruta à entrega final
+            Da estratégia à entrega final
           </h2>
         </Reveal>
 

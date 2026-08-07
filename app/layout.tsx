@@ -25,17 +25,20 @@ const siteUrl = "https://c2minds.com.br";
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "C2 Minds — Agência Criativa de Edição de Vídeo",
+    default: "C2 Minds — Estratégia de Conteúdo & Crescimento Digital",
     template: "%s | C2 Minds",
   },
   description:
-    "A C2 Minds transforma gravações em conteúdo de alto impacto visual. Cortes para redes sociais, edição de podcasts e vídeos para YouTube com ritmo, identidade e foco em resultado.",
+    "A C2 Minds une estratégia, copywriting e produção de alta performance para transformar marcas e criadores em referência do seu nicho. Posicionamento, roteiro e edição com foco em retenção e conversão.",
   keywords: [
+    "agência de conteúdo",
+    "estratégia de conteúdo",
+    "copywriting para redes sociais",
+    "posicionamento de marca",
     "edição de vídeo",
     "cortes para redes sociais",
     "edição de podcast",
     "vídeos para YouTube",
-    "agência de edição de vídeo",
     "C2 Minds",
   ],
   authors: [{ name: "Gustavo Cardoso" }],
@@ -45,16 +48,16 @@ export const metadata: Metadata = {
     locale: "pt_BR",
     url: siteUrl,
     siteName: "C2 Minds",
-    title: "C2 Minds — Agência Criativa de Edição de Vídeo",
+    title: "C2 Minds — Estratégia de Conteúdo & Crescimento Digital",
     description:
-      "Transformamos gravações em conteúdo de alto impacto visual. Cortes, podcasts e vídeos para YouTube com ritmo e propósito comercial.",
+      "Posicionamento, copywriting e produção de alta performance para marcas, criadores e negócios digitais que querem crescer com conteúdo estratégico.",
     images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "C2 Minds" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "C2 Minds — Agência Criativa de Edição de Vídeo",
+    title: "C2 Minds — Estratégia de Conteúdo & Crescimento Digital",
     description:
-      "Cortes para redes sociais, edição de podcasts e vídeos para YouTube com foco em retenção e conversão.",
+      "Estratégia, copywriting e produção de alta performance com foco em retenção e conversão.",
     images: ["/og-image.png"],
   },
   icons: {
@@ -74,7 +77,7 @@ export default function RootLayout({
     "@type": "ProfessionalService",
     name: "C2 Minds",
     description:
-      "Agência criativa especializada em edição de vídeo para marcas, criadores de conteúdo, podcasts e e-commerce.",
+      "Agência de estratégia de conteúdo e crescimento digital — posicionamento, copywriting e produção de alta performance para marcas, criadores de conteúdo, podcasts e e-commerce.",
     url: siteUrl,
     founder: { "@type": "Person", name: "Gustavo Cardoso" },
     foundingDate: "2026",

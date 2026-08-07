@@ -49,7 +49,7 @@ export function Hero() {
             className="mb-6 inline-flex items-center gap-2 rounded-full border border-line px-4 py-1.5 font-mono text-xs text-mist"
           >
             <span className="h-1.5 w-1.5 rounded-full bg-violet-light glow-violet" />
-            REC · Agência criativa de edição de vídeo desde 2026
+            Estratégia de conteúdo & crescimento digital desde 2026
           </motion.div>
 
           <motion.h1
@@ -58,9 +58,9 @@ export function Hero() {
             transition={{ duration: 0.7, delay: 0.1 }}
             className="text-balance font-display text-4xl font-semibold leading-[1.05] tracking-tight sm:text-5xl lg:text-6xl"
           >
-            Gravação bruta.
+            Estratégia que se vê.
             <br />
-            <span className="grade-text">Corte de alto impacto.</span>
+            <span className="grade-text">Conteúdo que retém.</span>
           </motion.h1>
 
           <motion.p
@@ -69,9 +69,10 @@ export function Hero() {
             transition={{ duration: 0.7, delay: 0.2 }}
             className="mt-6 max-w-xl text-balance text-lg text-mist"
           >
-            A C2 Minds transforma suas gravações em vídeos com ritmo, identidade
-            e propósito comercial — cortes para redes sociais, podcasts e
-            YouTube, feitos para prender atenção e gerar resultado.
+            A C2 Minds une posicionamento, copywriting e produção de alta
+            performance para transformar marcas, criadores e negócios digitais
+            em referências dentro do seu nicho — com conteúdo pensado para
+            reter atenção e converter.
           </motion.p>
 
           <motion.div
